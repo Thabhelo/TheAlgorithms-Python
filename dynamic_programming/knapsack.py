@@ -7,7 +7,6 @@ def MF_knapsack(i,wt,val,j):
     unlike the below example
     F is a 2D array with -1s filled up
     '''
-    global F  # a global dp table for knapsack
     if F[i][j] < 0:
         if j < wt[i - 1]:
             val = MF_knapsack(i - 1,wt,val,j)
@@ -26,7 +25,7 @@ def knapsack(W, wt, val, n):
             else:
                 dp[i][w] = dp[i-1][w]
 
-    return dp[n][w]
+    return dp[n][W]
 
 if __name__ == '__main__':
     '''
