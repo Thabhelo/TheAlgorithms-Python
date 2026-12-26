@@ -16,7 +16,6 @@ scc = []
 component = []
 
 def dfs(u):
-    global g, r, scc, component, visit, stack
     if visit[u]: return
     visit[u] = True
     for v in g[u]:
@@ -24,7 +23,6 @@ def dfs(u):
     stack.append(u)
 
 def dfs2(u):
-    global g, r, scc, component, visit, stack
     if visit[u]: return
     visit[u] = True
     component.append(u)
@@ -32,7 +30,7 @@ def dfs2(u):
         dfs2(v)
 
 def kosaraju():
-    global g, r, scc, component, visit, stack
+    global component, visit
     for i in range(n):
         dfs(i)
     visit = [False]*n

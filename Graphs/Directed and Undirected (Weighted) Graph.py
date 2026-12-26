@@ -151,6 +151,7 @@ class DirectedGraph:
 		visited.append(s)
 		parent = -2
 		indirect_parents = []
+		on_the_way_back = False
 		ss = s
 		anticipating_nodes = set()
 
@@ -198,6 +199,7 @@ class DirectedGraph:
 		visited.append(s)
 		parent = -2
 		indirect_parents = []
+		on_the_way_back = False
 		ss = s
 		anticipating_nodes = set()
 
@@ -366,6 +368,7 @@ class Graph:
 		visited.append(s)
 		parent = -2
 		indirect_parents = []
+		on_the_way_back = False
 		ss = s
 		anticipating_nodes = set()
 
@@ -413,6 +416,7 @@ class Graph:
 		visited.append(s)
 		parent = -2
 		indirect_parents = []
+		on_the_way_back = False
 		ss = s
 		anticipating_nodes = set()
 

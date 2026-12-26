@@ -16,8 +16,7 @@ buffer_space, params_space = [], []
 machine_time = 0
 
 def push(seed):
-  global buffer_space, params_space, machine_time, \
-    K, m, t
+  global machine_time
 
   # Choosing Dynamical Systems (All)
   for key, value in enumerate(buffer_space):
@@ -44,8 +43,7 @@ def push(seed):
   machine_time += 1
 
 def pull():
-  global buffer_space, params_space, machine_time, \
-    K, m, t
+  global machine_time
 
   # PRNG (Xorshift by George Marsaglia)
   def xorshift(X, Y):
@@ -79,8 +77,7 @@ def pull():
   return xorshift(X, Y) % 0xFFFFFFFF
 
 def reset():
-  global buffer_space, params_space, machine_time, \
-    K, m, t
+  global buffer_space, params_space, machine_time
 
   buffer_space = K; params_space = [0] * m
   machine_time = 0
